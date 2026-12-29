@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="44dp"
+    android:height="28dp"
+    android:viewportWidth="44"
+    android:viewportHeight="28">
+    <!-- Left circle (#EB001B): center (14,14), radius 12 -->
+    <path
+        android:fillColor="#EB001B"
+        android:pathData="M14,2 A12,12 0 1,0 14,26 A12,12 0 1,0 14,2 Z" />
+    <!-- Right circle (#F79E1B): center (30,14), radius 12 -->
+    <path
+        android:fillColor="#F79E1B"
+        android:pathData="M30,2 A12,12 0 1,0 30,26 A12,12 0 1,0 30,2 Z" />
+    <!-- Exact overlapping vesica piscis lens (#FF5F00): intersection at x=22, y=14 +/- sqrt(144-64) = 14 +/- 8.944 -->
+    <path
+        android:fillColor="#FF5F00"
+        android:pathData="M22,5.056 A12,12 0 0,1 22,22.944 A12,12 0 0,1 22,5.056 Z" />
+</vector>

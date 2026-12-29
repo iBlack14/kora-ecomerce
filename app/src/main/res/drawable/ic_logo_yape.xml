@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="44dp"
+    android:height="44dp"
+    android:viewportWidth="44"
+    android:viewportHeight="44">
+    <path android:pathData="M12,0 L32,0 A12,12 0 0,1 44,12 L44,32 A12,12 0 0,1 32,44 L12,44 A12,12 0 0,1 0,32 L0,12 A12,12 0 0,1 12,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="44"
+                android:endY="44"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#832596" android:offset="0.0" />
+                <item android:color="#531363" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Yape signature teal bubble -->
+    <path
+        android:fillColor="#00E0C6"
+        android:pathData="M34.5,6 A4.5,4.5 0 1,0 34.5,15 A4.5,4.5 0 1,0 34.5,6 Z" />
+    <!-- Stylish rounded Yape mark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12.5,12.5 C12.5,11.1 13.7,10.2 15.0,10.2 C16.0,10.2 16.9,10.8 17.4,11.7 L22.0,20.5 L26.6,11.7 C27.1,10.8 28.0,10.2 29.0,10.2 C30.3,10.2 31.5,11.1 31.5,12.5 C31.5,13.0 31.3,13.6 31.0,14.1 L24.6,25.5 L24.6,32.0 C24.6,33.4 23.4,34.5 22.0,34.5 C20.6,34.5 19.4,33.4 19.4,32.0 L19.4,25.5 L13.0,14.1 C12.7,13.6 12.5,13.0 12.5,12.5 Z" />
+</vector>

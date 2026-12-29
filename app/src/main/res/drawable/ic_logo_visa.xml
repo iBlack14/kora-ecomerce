@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="32dp"
+    android:viewportWidth="48"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="#1A1F71"
+        android:pathData="M6,0 L42,0 A6,6 0 0,1 48,6 L48,26 A6,6 0 0,1 42,32 L6,32 A6,6 0 0,1 0,26 L0,6 A6,6 0 0,1 6,0 Z" />
+    <path
+        android:fillColor="#252E96"
+        android:pathData="M0,6 A6,6 0 0,1 6,0 L28,0 L16,32 L6,32 A6,6 0 0,1 0,26 Z" />
+    <!-- Classic golden wing tip on V -->
+    <path
+        android:fillColor="#F7B600"
+        android:pathData="M7.2,10.2 L12.0,10.2 C12.4,10.2 12.7,10.4 12.8,10.8 L13.8,15.2 L10.7,11.6 C10.0,10.9 8.7,10.4 7.2,10.2 Z" />
+    <!-- V -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10.4,11.3 L13.4,11.3 L15.0,18.9 L17.9,10.2 L20.7,10.2 L16.2,21.8 L13.2,21.8 Z" />
+    <!-- I -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M21.8,10.2 L24.5,10.2 L22.6,21.8 L19.9,21.8 Z" />
+    <!-- S -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31.9,10.5 L31.4,12.8 C30.6,12.4 29.7,12.2 28.9,12.2 C27.8,12.2 27.3,12.7 27.3,13.2 C27.3,13.9 28.2,14.3 29.3,14.8 C31.0,15.6 32.0,16.5 32.0,18.1 C32.0,20.4 29.9,22.0 27.1,22.0 C25.7,22.0 24.4,21.7 23.6,21.3 L24.2,18.9 C25.0,19.4 26.0,19.7 27.0,19.7 C28.1,19.7 29.1,19.2 29.1,18.4 C29.1,17.8 28.5,17.4 27.2,16.8 C25.6,16.1 24.5,15.1 24.5,13.5 C24.5,11.4 26.5,10.0 29.1,10.0 C30.3,10.0 31.3,10.2 31.9,10.5 Z" />
+    <!-- A -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37.9,10.2 L40.2,10.2 L42.4,21.8 L39.8,21.8 L39.4,19.6 L35.6,19.6 L34.7,21.8 L31.9,21.8 L36.6,11.0 C36.9,10.4 37.3,10.2 37.9,10.2 Z M38.2,13.2 L36.4,17.5 L39.0,17.5 Z" />
+</vector>

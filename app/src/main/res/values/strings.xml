@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Kora</string>
+    <string name="store_tagline">Ingeniería y sonido minimalista</string>
+    <string name="currency_symbol">S/</string>
+</resources>

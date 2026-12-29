@@ -1,0 +1,6 @@
+{
+  "name": "Kora",
+  "description": "Kora — Tienda virtual minimalista de tecnología, audio y accesorios con estética editorial y compras rápidas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
